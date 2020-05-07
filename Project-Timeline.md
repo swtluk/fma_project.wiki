@@ -23,3 +23,14 @@ Welcome to the fma_project wiki!
 <li> To Do:
 <ul>
 <li> Start looking at data: EDA, preprocessing
+
+#### April 30-May 7, 2020 
+<li> Decided to work on the small dataset
+<li> Converted the audio data (mp3) to mel-spectrogram
+<li> CNN using mfcc
+<ul>
+<li> To Do:
+<ul>
+<li> Improvements for CNN
+<li> CNN and RNN, CRNN, or CNN and RNN in Parallel
+<li> CNN using mel-spectrogram
