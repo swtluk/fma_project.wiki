@@ -23,6 +23,9 @@ Welcome to the fma_project wiki!
 <li> To Do:
 <ul>
 <li> Start looking at data: EDA, preprocessing
+</ul>
+</li>
+</ul>
 
 #### April 30-May 7, 2020 
 <li> Decided to work on the small dataset
